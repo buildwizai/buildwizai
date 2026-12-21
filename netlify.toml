@@ -1,0 +1,4 @@
+# buildwizai.com: plain static site, no build step. Netlify serves website/ as is
+# and uses website/404.html for unknown paths.
+[build]
+  publish = "website"
